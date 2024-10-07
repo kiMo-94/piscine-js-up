@@ -2,7 +2,9 @@
 let smalls = Number.MIN_VALUE;
 
 let biggie = Number.MAX_VALUE;
-if (biggie > 1.7976931348623157e308 { biggie = 1.7976931348623157e308}
+if (biggie > 1.7976931348623157e308) {
+    biggie = 1.7976931348623157e308
+}
 
 
 console.log(smalls);
