@@ -4,7 +4,7 @@ function id(a) {
 }
 
 function getLength(a) {
-    return a.length
+    return a.length;
 }
 
 console.log(getLength("blue"));
