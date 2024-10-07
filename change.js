@@ -14,5 +14,5 @@ function set(key, value) {
     return sourceObject[key];
 }
 
-console.log(set('num', 23));
-console.log(set('num', '33'));
+// console.log(set('num', 23));
+// console.log(set('num', '33'));
