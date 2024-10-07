@@ -10,7 +10,8 @@ function get(a) {
 }
 
 function set(key, value) {
-    sourceObject[key] = parseInt(value);
+    // sourceObject[key] = parseInt(value);
+    sourceObject[key] = value;
     return sourceObject[key];
 }
 
