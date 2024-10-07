@@ -14,7 +14,4 @@ function set(key, value) {
     return sourceObject[key];
 }
 
-console.log(get('num'));
-console.log(get('bool'));
-console.log(get('str'));
-console.log(get('log'));
+console.log(set('num', 23));
