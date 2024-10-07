@@ -24,5 +24,5 @@ function dogYears(planetName, age) {
     }
 }
 
-console.log(dogYears('earth', 70057600))
-console.log(dogYears('Mercury', 70057600))
+console.log(dogYears('earth', 1000000000))
+console.log(dogYears('Mercury', 1000000000))
