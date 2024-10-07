@@ -5,7 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="db99a8c9-47e6-469c-b9b7-c33688ed9038" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/last-first-kiss.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/concat-str.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -64,7 +65,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1728312319287</updated>
-      <workItem from="1728312320248" duration="7794000" />
+      <workItem from="1728312320248" duration="8112000" />
     </task>
     <servers />
   </component>
