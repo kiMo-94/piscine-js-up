@@ -14,7 +14,7 @@ const nested = {
         bool: true,
     }
 }
-frozenObjects = [arr, obj, nested];
+let frozenObjects = [arr, obj, nested];
 frozenObjects.forEach(object => {
     Object.freeze(object)
 });
