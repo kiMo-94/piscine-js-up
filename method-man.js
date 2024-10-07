@@ -1,7 +1,6 @@
 
 function words (str) {
-    newArr = str.split(' ');
-    return newArr;
+    return str.split(' ');
 }
 
 function sentence (arr) {
@@ -19,3 +18,6 @@ function whisper (str) {
 function capitalize (str) {
     return str[0].toUpperCase() + str.slice(1).toLowerCase();
 }
+
+console.log(words("blue sky rocket"));
+console.log(capitalize("sKyroCKET"));
