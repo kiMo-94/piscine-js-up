@@ -1,11 +1,16 @@
-// const person = {
-//     name: 'Rick',
-//     age: 77,
-//     country: 'US',
-// }
+const person = {
+    name: 'Rick',
+    age: 77,
+    country: 'US',
+}
 const clone1 = person;
 const clone2 = person;
-let samePerson = person;
+let samePerson = Object.freeze({ ...person});
 
-Object.freeze(clone1);
-Object.freeze(clone2);
+person.age++;
+person.country = 'FR';
+
+
+console.log(clone1.age); // Output: '78'
+console.log(clone2.age); // Output: '78'
+console.log(samePerson.age); // Output: '77'
