@@ -7,14 +7,15 @@ const obj = {
     undef: undefined,
 };
 const nested = {
-    arr: [4,2],
+    arr: [4, undefined, 2],
     obj: {
         str: 'string2',
         num: 1,
         bool: true,
-    }
+    },
 }
 let frozenObjects = [arr, obj, nested];
+
 frozenObjects.forEach(object => {
-    Object.freeze(object)
+    Object.freeze(object);
 });
