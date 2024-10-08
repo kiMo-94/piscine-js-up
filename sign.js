@@ -6,7 +6,7 @@ function sign(num) {
 }
 
 function sameSign(a, b) {
-    return ((a > 0 && b > 0) || (a < 0 && b < 0));
+    return ((a > 0 && b > 0) || (a < 0 && b < 0) || (a === 0 && b === 0));
 }
 
 console.log(sameSign(-1, 2))
