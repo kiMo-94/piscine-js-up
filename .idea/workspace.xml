@@ -63,6 +63,7 @@
       <option name="presentableId" value="Default" />
       <updated>1728312319287</updated>
       <workItem from="1728312320248" duration="15515000" />
+      <workItem from="1728397714664" duration="298000" />
     </task>
     <servers />
   </component>
@@ -74,7 +75,6 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/primitives.js</url>
-          <properties lambdaOrdinal="-1" />
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
