@@ -14,13 +14,13 @@ function multiply(a, b) {
 }
 
 function divide(a, b) {
-    let res;
+    let result;
     if (a === 0) {
-        res = 0;
+        result = 0;
     } else if (b === 1) {
-        res = a;
+        result = a;
     } else if (b === -1) {
-        res = -a;
+        result = -a;
     } else if (b === 0) {
         return Infinity;
     } else {
@@ -38,9 +38,9 @@ function divide(a, b) {
             a -= b;
             count++;
         }
-        res = neg ? -count : count;
+        result = neg ? -count : count;
     }
-    return res;
+    return result;
 }e
 
 function modulo(num, divisor) {

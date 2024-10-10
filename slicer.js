@@ -3,7 +3,7 @@ function slice(input, start, end) {
     if (end === undefined) {
         end = input.length;
     }
-    let res;
+    let result;
     if (start < 0) {
         start = input.length + start;
     }
@@ -11,16 +11,16 @@ function slice(input, start, end) {
         end = input.length + end;
     }
     if (typeof input === "string") {
-        res = "";
+        result = "";
         for (let i = start; i < end; i++) {
-            res += input[i];
+            result += input[i];
         }
     }
     if (Array.isArray(input)) {
-        res = [];
+        result = [];
         for (let i = start; i < end; i++) {
-            res.push(input[i]);
+            result.push(input[i]);
         }
     }
-    return res;
+    return result;
 }
