@@ -41,7 +41,7 @@ function divide(a, b) {
         res = neg ? -count : count;
     }
     return res;
-}
+}e
 
 function modulo(num, divisor) {
     return num - multiply(divisor, divide(num, divisor));
