@@ -1,6 +1,6 @@
 
 function indexOf(arr, item, index) {
-    for (var i = index || 0; i < arr.length; i++) {
+    for (let i = index || 0; i < arr.length; i++) {
         if (arr[i] === item) {
             return i;
         }
@@ -9,7 +9,7 @@ function indexOf(arr, item, index) {
 }
 
 function lastIndexOf(arr, item, index) {
-    for (var i = index || arr.length - 1; i >= 0; i--) {
+    for (let i = index || arr.length - 1; i >= 0; i--) {
         if (arr[i] === item) {
             return i;
         }
