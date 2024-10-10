@@ -1,71 +1,86 @@
-
-function round(num) {
-    let numToStr = num.toString();
-
-    let arr = numToStr.split('.');
-
-    let firstNum = arr[0];
-    let secondNum = arr[1];
-    if (secondNum === undefined) secondNum = "0";
-
-    let rounded;
-    if (secondNum[0] < 5) {
-        rounded = parseInt(firstNum);
-    } else {
-        if (firstNum < 0) rounded = parseInt(firstNum)-1;
-        else {
-            rounded = parseInt(firstNum) + 1;
-        }
+function round(int) {
+    let neg = false;
+    if (int < 0) {
+        neg = true;
+        int = -int;
     }
-
-    return rounded;
-}
-
-function ceil(num) {
-    let numToStr = num.toString();
-
-    let arr = numToStr.split('.');
-
-    let firstNum = arr[0];
-    let secondNum = arr[1];
-    if (secondNum === undefined) secondNum = "0";
-
-    let ceiling;
-    if (parseInt(secondNum) > 0) {
-        if (firstNum > 0){
-            ceiling = parseInt(firstNum) + 1;
+    let counter = 0;
+    while (!(int < 1 && int > -1)) {
+        int -= 1;
+        counter++;
+    }
+    if (int < 0.5) {
+        if (neg) {
+            return -counter;
         } else {
-            ceiling = parseInt(firstNum);
+            return counter;
         }
     } else {
-        ceiling = parseInt(firstNum);
+        if (neg) {
+            return -counter - 1;
+        } else {
+            return counter + 1;
+        }
     }
-
-    return ceiling;
 }
 
-function floor(num) {
-    let numToStr = num.toString();
-
-    let arr = numToStr.split('.');
-
-    let firstNum = arr[0];
-    let secondNum = arr[1];
-    if (secondNum === undefined) secondNum = "0";
-
-    let floor;
-    if (firstNum < 0) {
-        floor = parseInt(firstNum)-1;
+function floor(int) {
+    let neg = false;
+    if (int < 0) {
+        neg = true;
+        int = -int;
+    }
+    let intCopy = int;
+    let counter = 0;
+    while (!(intCopy < 1 && intCopy > -1)) {
+        intCopy -= 1;
+        counter++;
+    }
+    if (neg) {
+        return -counter - 1;
     } else {
-        floor = parseInt(firstNum);
+        return counter;
     }
-
-
-    return floor;
 }
 
-function trunc(num) {
-    let arr = num.toString().split('.');
+function ceil(int) {
+    if (!int) return 0;
+    let neg = false;
+    if (int < 0) {
+        neg = true;
+        int = -int;
+    }
+    let intCopy = int;
+    let counter = 0;
+    while (!(intCopy < 1 && intCopy >= 0)) {
+        intCopy -= 1;
+        counter++;
+    }
+    if (neg) {
+        return -counter;
+    } else {
+        return counter + 1;
+    }
+}
 
-    return parseInt(arr[0]);
+function trunc(int) {
+    let counter = 0;
+    if (int > 0xfffffffff) {
+        int -= 0xfffffffff;
+        counter += 0xfffffffff;
+    }
+    let neg = false;
+    if (int < 0) {
+        neg = true;
+        int = -int;
+    }
+    let intCopy = int;
+    while (!(intCopy < 1 && intCopy > -1)) {
+        intCopy -= 1;
+        counter++;
+    }
+    if (neg) {
+        return -counter;
+    }
+    return counter;
 }
