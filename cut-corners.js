@@ -54,14 +54,20 @@ function ceil(int) {
     let counter = 0;
     while (!(intCopy < 1 && intCopy >= 0)) {
         intCopy -= 1;
+        console.log("intCopy: ", intCopy)
         counter++;
     }
     if (neg) {
         return -counter;
     } else {
+        if (intCopy === 0){
+            return counter
+        }
         return counter + 1;
     }
 }
+
+console.log( ceil(-6.1), ceil(-6))
 
 function trunc(int) {
     let counter = 0;
