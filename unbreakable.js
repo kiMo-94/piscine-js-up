@@ -6,12 +6,12 @@ function split(str, separator) {
     for (let i = 0; i < str.length; i++) {
         if (i === 0) {
             resultArr.push(str[i]);
-            console.log("push: ", str[i]);
+            // console.log("push: ", str[i]);
             continue
         }
         if (str[i] !== separator) {
             resultArr[wordCount] += str[i];
-            console.log("++: ", str[i]);
+            // console.log("++: ", str[i]);
 
         } else {
             resultArr.push(str[i+1]);
@@ -22,7 +22,7 @@ function split(str, separator) {
     return resultArr;
 }
 
-console.log(split('The quick brown', ' '))
+// console.log(split('The quick brown', ' '))
 
 function join(arr, separator = undefined) {
     let resultStr = "";
@@ -31,7 +31,7 @@ function join(arr, separator = undefined) {
     for (let i = 0; i < arr.length; i++) {
 
         resultStr += arr[i];
-        console.log("0 ++: ", arr[i]);
+        // console.log("0 ++: ", arr[i]);
 
         wordCount++;
         if (wordCount === arr.length) {
@@ -40,7 +40,7 @@ function join(arr, separator = undefined) {
 
         if (separator === undefined) {
             resultStr += ',';
-            console.log(",: ");
+            // console.log(",: ");
         } else {
             resultStr += separator;
         }
