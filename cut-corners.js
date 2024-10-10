@@ -35,7 +35,29 @@ function ceil(num) {
 
     return ceiling;
 }
-// console.log("first: ", firstNum, "\nsecond: ", secondNum);
-// console.log(ceil(0.667))
-// console.log(ceil(1.123))
-// console.log(ceil(2.05))
+
+function floor(num) {
+    let numToStr = num.toString();
+
+    let arr = numToStr.split('.');
+
+    let firstNum = arr[0];
+    let secondNum = arr[1];
+
+    console.log("first: ", firstNum, "\nsecond: ", secondNum);
+
+    let floor;
+    if (parseInt(secondNum) > 0) {
+        floor = parseInt(firstNum);
+    } else {
+        floor = parseInt(firstNum);
+    }
+
+    return floor;
+}
+
+function trunc(num) {
+    let arr = num.toString().split('.');
+
+    return parseInt(arr[0]);
+}
