@@ -74,11 +74,11 @@ function split(str, sep) {
 //     return resultArr;
 // }
 
-console.log(split('The quick brown', ' '));
-console.log(split('ggg - ddd - b', ' - '));
-console.log(split('ee,ff,g,', ','));
-console.log(split('rrrr', 'rr'));
-
+// console.log(split('The quick brown', ' '));
+// console.log(split('ggg - ddd - b', ' - '));
+// console.log(split(',ee,ff,g,', ','));
+// console.log(split('rrrr', 'rr'));
+//
 
 function join(arr, separator = undefined) {
     let resultStr = "";
