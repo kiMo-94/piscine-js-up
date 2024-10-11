@@ -5,7 +5,7 @@ function sameAmount(str, exp1, exp2) {
 
 
     if (m1 === null || m2 === null) {
-        console.log("boo")
+        // console.log("boo")
         return false;
     }
     //
@@ -17,5 +17,5 @@ function sameAmount(str, exp1, exp2) {
     return m1.length === m2.length;
 }
 
-console.log(sameAmount("qqq qqqq ueb ec", /q /, /qqqqqqq/))
+// console.log(sameAmount("qqq qqqq ueb ec", /q /, /qqqqqqq/))
 // console.log(sameAmount('hello how are you', /l/, /e/));
