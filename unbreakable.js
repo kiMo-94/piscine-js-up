@@ -55,19 +55,25 @@ function split(str, separator) {
             // console.log("++: ", str[i]);
 
         } else {
-            resultArr.push(str[i + separator.length]);
+            if (!(i !== str.length-1)) {
+                resultArr.push('');
+                // console.log("push2: '", str[i], "'");
+            } else {
+                resultArr.push(str[i + separator.length]);
+                // console.log("push3: '", str[i], "'");
+            }
             wordCount++;
             sepCount = 0;
             i += separator.length;
-            // console.log("push2: '", str[i], "'");
+
         }
     }
     return resultArr;
 }
 
-// console.log(split('The quick brown', ' '))
-// console.log(split('ggg - ddd - b', ' - '))
-// console.log(split('ggg2"3sddd2"23sbb', '2"3s'))
+console.log(split('The quick brown', ' '));
+console.log(split('ggg - ddd - b', ' - '));
+console.log(split('ee,ff,g,', ','));
 
 function join(arr, separator = undefined) {
     let resultStr = "";
