@@ -8,7 +8,10 @@ function sameAmount(str, exp1, exp2) {
         return false;
     }
 
-    return m1.length === m2.length;
+    console.log(m1)
+    console.log(m2)
+
+    return m1 === m2;
 }
 
-// console.log(sameAmount("qqqqqqqq ueb ec", /qqq/, /qqqqqq/))
+console.log(sameAmount("qqq qqqq ueb ec", /q /, /qqqqqqq/))
