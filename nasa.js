@@ -8,10 +8,10 @@ function nasa(num) {
             result += "NASA";
         } else if (i % 3 === 0) {
             // console.log("sa:")
-            result += "SA";
+            result += "NA";
         } else if (i % 5 === 0){
             // console.log("na:")
-            result += "NA";
+            result += "SA";
         } else {
             // console.log("i: ", i)
             result += i.toString();
