@@ -20,4 +20,4 @@ function ionOut(str) {
 
 }
 
-console.log(ionOut("blue blowtion motion"));
+// console.log(ionOut("blue blowtion motion"));
