@@ -37,7 +37,7 @@ function split(str, separator) {
         // console.log("sepCount: '", sepCount, "'");
         // console.log("wordCount: '", wordCount, "'");
         // console.log("resultArr[wordCount]: '", resultArr[wordCount], "'");
-        if (i === 0) {
+        if (i === 0 && !separator.includes(str[0])) {
             resultArr.push(str[i]);
             // console.log("push1: '", str[i], "'");
             continue
