@@ -1,6 +1,6 @@
 
 function ionOut(str) {
-    const containsIon  = /\b\w*ion\w*\b/gi;  // 'gi' for global and case-insensitive search
+    const containsIon  = /\b\w*(?<=(t))ion\w*\b/gi;  // 'gi' for global and case-insensitive search
     const containsTion = /(?<=(t))(ion)/g
     let result = [];
 
@@ -20,4 +20,5 @@ function ionOut(str) {
 
 }
 
-// console.log(ionOut("blue blowtion motion"));
+console.log(ionOut("blue blowtion motion"));
+console.log(ionOut("promotion, provision"));
