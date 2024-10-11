@@ -17,8 +17,8 @@ function RNA(str) {
     return result;
 }
 
-console.log(RNA("ATCG"));
-console.log(DNA("ATCG"));
+// console.log(RNA("ATCG"));
+// console.log(DNA("ATCG"));
 
 function DNA(str) {
     str = str.toUpperCase();
