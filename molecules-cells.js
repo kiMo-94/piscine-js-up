@@ -11,14 +11,13 @@ function RNA(str) {
         } else if (str[i] === "T") {
             result += "A";
         } else if (str[i] === "A") {
-            result += "T";
+            result += "U";
         }
     }
     return result;
 }
 
-// console.log(RNA("ATCG"));
-// console.log(DNA("ATCG"));
+
 
 function DNA(str) {
     str = str.toUpperCase();
@@ -31,9 +30,12 @@ function DNA(str) {
             result += "C";
         } else if (str[i] === "A") {
             result += "T";
-        } else if (str[i] === "T") {
+        } else if (str[i] === "U") {
             result += "A";
         }
     }
     return result;
 }
+
+console.log(RNA("TAGC"));
+console.log(DNA("AUCG"));
