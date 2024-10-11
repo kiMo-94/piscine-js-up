@@ -25,4 +25,4 @@ function nasa(num) {
     return result;
 }
 
-console.log(nasa(15))
+// console.log(nasa(15))
