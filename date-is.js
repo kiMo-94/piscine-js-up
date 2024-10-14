@@ -1,7 +1,7 @@
 function isValid(d){
     // Check if input is a Date object
     if (d instanceof Date) {
-        return !isNaN(d.getTime());
+        return !isNaN(Date.parse(d));
     }
 
     // Check if input is a number (timestamp)
@@ -11,8 +11,7 @@ function isValid(d){
 
     // If input is a string, try to parse it as a date
     if (typeof d === 'string') {
-        let timestamp = Date.parse(d);
-        return !isNaN(timestamp); // Valid date strings return a valid timestamp
+        return false; // Valid date strings return a valid timestamp
     }
 
     // For any other input types, return false (e.g. undefined, objects, NaN)
