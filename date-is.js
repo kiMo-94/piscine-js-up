@@ -17,8 +17,10 @@ function isValid(d){
     // For any other input types, return false (e.g. undefined, objects, NaN)
     return false;
 }
-console.log(isValid('2013-01-01'));
-console.log(isValid(new Date('')));
+// console.log(isValid('2013-01-01'));
+// console.log(isValid(new Date('')));
+// console.log(isValid(new Date()));
+// console.log(isValid(new Date('2013-01-01')));
 // console.log(isValid(''));
 // console.log(isValid('NaN'));
 
