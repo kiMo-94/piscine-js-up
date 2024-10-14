@@ -39,14 +39,20 @@ function isBefore(d1, d2){
 function isFuture(d){
     //find today's date with the Date constructor
     const today = new Date();
-    return Date.parse(d) > today;
+
+    //when comparing to a date object, can't use Date.parse(d) as it is in milliseconds
+    //using getTime to get time from both and compare
+    return d.getTime() > today.getTime();
 }
 // console.log("isFuture\n", isFuture('2023-01-01'))
 
 function isPast(d){
-    //find today's date with the Date constructor
+    //find today's date with the Date constructor, getting a Date object
     const today = new Date();
-    return Date.parse(d) < today;
+
+    //when comparing to a date object, can't use Date.parse(d) as it is in milliseconds
+    //using getTime to get time from both and compare
+    return d.getTime() < today.getTime();
 }
 // console.log("isPast\n", isPast('2026-01-01'));
 
