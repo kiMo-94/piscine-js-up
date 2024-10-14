@@ -68,7 +68,7 @@ function isPast(d){
 
     //when comparing to a date object, can't use Date.parse(d) as it is in milliseconds
     //using getTime to get time from both and compare
-    return validDate.getTime() < today.getTime();
+    return d.getTime() < today.getTime();
 }
 // console.log("isPast\n", isPast('2026-01-01'));
 
