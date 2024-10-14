@@ -1,4 +1,4 @@
-function isValid(d){
+export function isValid(d){
     // Check if input is a Date object
     if (d instanceof Date) {
         return !isNaN(Date.parse(d));
