@@ -3,7 +3,7 @@ function isFriday(date){
 }
 
 function isWeekend(date){
-    return getDateDay(date) === 6 || 7;
+    return getDateDay(date) === (6 || 7);
 }
 
 function isLeapYear(date){
@@ -29,6 +29,8 @@ function getDateDay(date) {
 
     //turn last day into a number
     let dayNumber = Number(day);
+
+    console.log("dayNumber: ", dayNumber);
 
     // Validate input
     if (dayNumber < 0 ||
@@ -57,3 +59,5 @@ function isValid(d){
     // For any other input types, return false (e.g. undefined, objects, NaN)
     return false;
 }
+
+console.log(isWeekend(new Date('1929-02-13')));
