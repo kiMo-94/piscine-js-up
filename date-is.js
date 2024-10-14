@@ -29,7 +29,7 @@ function isAfter(d1, d2){
     const validDate1 = isValid(d1), validDate2 = isValid(d2);
     if (!validDate1 || !validDate2) return false;
 
-    return validDate1.getTime() > validDate2.getTime();
+    return Date.parse(d1) > Date.parse(d2);
 }
 // console.log("isAfter:\n", isAfter('2016-01-01', '2015-01-01'));
 // console.log("isAfter:\n", isAfter('2016-01-01', '2017-01-01'));
@@ -39,7 +39,7 @@ function isBefore(d1, d2){
     const validDate1 = isValid(d1), validDate2 = isValid(d2);
     if (!validDate1 || !validDate2) return false;
 
-    return validDate1.getTime() < validDate2.getTime();
+    return Date.parse(d1) < Date.parse(d2);
 }
 // console.log("isBefore:\n", isBefore('2016-01-01', '2015-01-01'));
 // console.log("isBefore:\n", isBefore('2016-01-01', '2017-01-01'));
