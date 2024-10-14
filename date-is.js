@@ -1,25 +1,39 @@
 function isValid(d){
-    //return date parsed from the string, otherwise return NaN
-    let timestamp = Date.parse(d);
+    // Check if input is a Date object
+    if (d instanceof Date) {
+        return !isNaN(d.getTime());
+    }
 
-    //if it's NaN, return false
-    return isNaN(timestamp) !== false;
+    // Check if input is a number (timestamp)
+    if (typeof d === 'number') {
+        return !isNaN(d) && isFinite(d); // Check if it's a valid finite number
+    }
+
+    // If input is a string, try to parse it as a date
+    if (typeof d === 'string') {
+        let timestamp = Date.parse(d);
+        return !isNaN(timestamp); // Valid date strings return a valid timestamp
+    }
+
+    // For any other input types, return false (e.g. undefined, objects, NaN)
+    return false;
 }
-console.log(isValid('2013-01-01'))
-// console.log(isValid(''))
-// console.log(isValid('NaN'))
+console.log(isValid('2013-01-01'));
+console.log(isValid(new Date('')));
+// console.log(isValid(''));
+// console.log(isValid('NaN'));
 
 function isAfter(d1, d2){
     return Date.parse(d1) > Date.parse(d2);
 }
-// console.log("isAfter:\n", isAfter('2016-01-01', '2015-01-01'))
-// console.log("isAfter:\n", isAfter('2016-01-01', '2017-01-01'))
+// console.log("isAfter:\n", isAfter('2016-01-01', '2015-01-01'));
+// console.log("isAfter:\n", isAfter('2016-01-01', '2017-01-01'));
 
 function isBefore(d1, d2){
     return Date.parse(d1) < Date.parse(d2);
 }
-// console.log("isBefore:\n", isBefore('2016-01-01', '2015-01-01'))
-// console.log("isBefore:\n", isBefore('2016-01-01', '2017-01-01'))
+// console.log("isBefore:\n", isBefore('2016-01-01', '2015-01-01'));
+// console.log("isBefore:\n", isBefore('2016-01-01', '2017-01-01'));
 
 function isFuture(d){
     //find today's date with the Date constructor
@@ -33,5 +47,5 @@ function isPast(d){
     const today = new Date();
     return Date.parse(d) < today;
 }
-// console.log("isPast\n", isPast('2026-01-01'))
+// console.log("isPast\n", isPast('2026-01-01'));
 
