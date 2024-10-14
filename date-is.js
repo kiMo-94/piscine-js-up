@@ -25,18 +25,30 @@ function isValid(d){
 // console.log(isValid('NaN'));
 
 function isAfter(d1, d2){
-    return Date.parse(d1) > Date.parse(d2);
+    //validate the dates first
+    const validDate1 = isValid(d1), validDate2 = isValid(d2);
+    if (!validDate1 || !validDate2) return false;
+
+    return validDate1.getTime() > validDate2.getTime();
 }
 // console.log("isAfter:\n", isAfter('2016-01-01', '2015-01-01'));
 // console.log("isAfter:\n", isAfter('2016-01-01', '2017-01-01'));
 
 function isBefore(d1, d2){
-    return Date.parse(d1) < Date.parse(d2);
+    //validate the dates first
+    const validDate1 = isValid(d1), validDate2 = isValid(d2);
+    if (!validDate1 || !validDate2) return false;
+
+    return validDate1.getTime() < validDate2.getTime();
 }
 // console.log("isBefore:\n", isBefore('2016-01-01', '2015-01-01'));
 // console.log("isBefore:\n", isBefore('2016-01-01', '2017-01-01'));
 
 function isFuture(d){
+    //validate the dates first
+    const validDate = isValid(d);
+    if (!validDate) return false;
+
     //find today's date with the Date constructor
     const today = new Date();
 
@@ -47,12 +59,16 @@ function isFuture(d){
 // console.log("isFuture\n", isFuture('2023-01-01'))
 
 function isPast(d){
+    //validate the dates first
+    const validDate = isValid(d);
+    if (!validDate) return false;
+
     //find today's date with the Date constructor, getting a Date object
     const today = new Date();
 
     //when comparing to a date object, can't use Date.parse(d) as it is in milliseconds
     //using getTime to get time from both and compare
-    return d.getTime() < today.getTime();
+    return validDate.getTime() < today.getTime();
 }
 // console.log("isPast\n", isPast('2026-01-01'));
 
