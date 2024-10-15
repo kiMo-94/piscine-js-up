@@ -30,7 +30,7 @@ function getDateDay(date) {
     //turn last day into a number
     let dayNumber = Number(day);
 
-    console.log("dayNumber: ", dayNumber);
+    // console.log("dayNumber: ", dayNumber);
 
     // Validate input
     if (dayNumber < 0 ||

@@ -1,9 +1,9 @@
-
 function countLeapYears(date) {
-    // console.log("d", date)
-    if (!date instanceof Date) return false;
-
-    const year = date.getFullYear();
-    return Math.floor(year/4);
+    let years = 0;
+    for (let year = 1; year < date.getFullYear(); year++) {
+        if (year % 4 === 0 && (year % 100 !== 0 || year % 400 === 0)) {
+            years++;
+        }
+    }
+    return years;
 }
-
