@@ -41,17 +41,18 @@ function fahrenheitToCelsius(fahrenheitArr) {
 
 console.log("fahrenheitToCelsius: ", fahrenheitToCelsius(['68°F', '59°F', '25°F'])); // -> ['20°C', '15°C', '-4°C'])
 
-// function trimTemp(mapArr) {
-//     let resultArr = mapArr.map(item => {
-//         resultArr.push(item.city);
-//     })
-//     return resultArr;
-// }
-//
-// trimTemp([
-//     { city: 'Los Angeles', temperature: '  101 °F   ' },
-//     { city: 'San Francisco', temperature: ' 84 ° F   ' },
-// ]) /* -> [
-//   { city: 'Los Angeles', temperature: '101°F' },
-//   { city: 'San Francisco', temperature: '84°F' },
-// ] */
+function trimTemp(objects) {
+    return objects.map(object => {
+        // return object.temperature.trim().split(" ").join().replaceAll(",", "");
+        object.temperature =  object.temperature.trim().split(" ").join().replaceAll(",", "");
+        return object;
+    })
+}
+
+console.log("trimTemp: ", trimTemp([
+    { city: 'Los Angeles', temperature: '  101 °F   ' },
+    { city: 'San Francisco', temperature: ' 84 ° F   ' },
+])); /* -> [
+  { city: 'Los Angeles', temperature: '101°F' },
+  { city: 'San Francisco', temperature: '84°F' },
+] */
