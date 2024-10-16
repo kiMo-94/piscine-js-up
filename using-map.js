@@ -55,7 +55,6 @@ function fToC(parts){
 
 function trimTemp(objects) {
     return objects.map(object => {
-        // return object.temperature.trim().split(" ").join().replaceAll(",", "");
         object.temperature =  object.temperature.trim().split(" ").join("");
         return object;
     })
