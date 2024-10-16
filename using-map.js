@@ -20,10 +20,10 @@ function upperCasingStates(strArr) {
         let resultPart = parts.map(part => {
             let firstLetterCap = part.charAt(0).toUpperCase()
             let remainder = part.slice(1);
-            return firstLetterCap + remainder + " ";
+            return firstLetterCap + remainder;
         });
         // Join the transformed parts back into a single string
-        return resultPart.join(" ").trim();
+        return resultPart.join(" ");
     });
 
 }
