@@ -21,13 +21,13 @@ function upperCasingStates(strArr) {
     return strArr.map(item => {
         let parts = item.split(" ");
 
-        let resultPart = parts.map(part => {
+        let result = parts.map(part => {
             let firstLetterCap = part.charAt(0).toUpperCase()
             let remainder = part.slice(1);
             return firstLetterCap + remainder;
         });
         // Join the transformed parts back into a single string
-        return resultPart.join(" ");
+        return result.join(" ");
     });
 
 }
