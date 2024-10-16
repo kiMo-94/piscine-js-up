@@ -36,23 +36,23 @@ console.log("upperCasingStates: ", upperCasingStates(['alabama', 'new jersey']))
 
 function fahrenheitToCelsius(fahrenheitArr) {
     if (typeof fahrenheitArr[0] === "object") {
-        console.log("object!")
         return fahrenheitArr.map(object => {
             let parts = object.temperature.split("°");
-            const tempF = parts[0];
-            let tempC = (tempF - 32) * 5/9;
-            return Math.round(tempC);
+            return fToC(parts);
         });
     } else if (typeof fahrenheitArr[0] === 'string') {
-        console.log("array!")
         return fahrenheitArr.map(str => {
             let parts = str.split("°");
-            const tempF = parts[0];
-            let tempC = (tempF - 32) * 5/9;
-            return Math.round(tempC);
+            return fToC(parts);
         })
     }
 
+}
+
+function fToC(parts){
+    const tempF = parts[0];
+    let tempC = (tempF - 32) * 5/9;
+    return Math.round(tempC) + "°C";
 }
 
 console.log("fahrenheitToCelsius: ", fahrenheitToCelsius(['68°F', '59°F', '25°F'])); // -> ['20°C', '15°C', '-4°C'])
@@ -76,7 +76,7 @@ console.log("trimTemp: ", trimTemp([
 function tempForecasts(objects) {
     return objects.map(object => {
         return fahrenheitToCelsius(objects) + //38°Celsius
-            "°Celcius in " +
+            "elcius in " +
             upperCasingStates(citiesOnly(objects)) + //Pasadena
             ", " +
             upperCasingStates(statesOnly(objects)) //California
