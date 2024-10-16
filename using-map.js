@@ -7,15 +7,15 @@ function statesOnly(mapArr) {
     return mapArr.map((item) => item.state);
 }
 
-console.log("citiesOnly: ", citiesOnly([
-    {
-        city: 'Los Angeles',
-        temperature: '  101 °F   ',
-    },
-    {
-        city: 'San Francisco',
-        temperature: ' 84 ° F   ',
-    },]));
+// console.log("citiesOnly: ", citiesOnly([
+//     {
+//         city: 'Los Angeles',
+//         temperature: '  101 °F   ',
+//     },
+//     {
+//         city: 'San Francisco',
+//         temperature: ' 84 ° F   ',
+//     },]));
 
 function upperCasingStates(strArr) {
     return strArr.map(item => {
@@ -32,7 +32,7 @@ function upperCasingStates(strArr) {
 
 }
 
-console.log("upperCasingStates: ", upperCasingStates(['alabama', 'new jersey']));
+// console.log("upperCasingStates: ", upperCasingStates(['alabama', 'new jersey']));
 
 function fahrenheitToCelsius(fahrenheitArr) {
     if (typeof fahrenheitArr[0] === "object") {
@@ -52,10 +52,10 @@ function fahrenheitToCelsius(fahrenheitArr) {
 function fToC(parts){
     const tempF = parts[0];
     let tempC = (tempF - 32) * 5/9;
-    return Math.round(tempC) + "°C";
+    return Math.floor(tempC) + "°C";
 }
 
-console.log("fahrenheitToCelsius: ", fahrenheitToCelsius(['68°F', '59°F', '25°F'])); // -> ['20°C', '15°C', '-4°C'])
+// console.log("fahrenheitToCelsius: ", fahrenheitToCelsius(['68°F', '59°F', '25°F'])); // -> ['20°C', '15°C', '-4°C'])
 
 function trimTemp(objects) {
     return objects.map(object => {
@@ -65,13 +65,13 @@ function trimTemp(objects) {
     })
 }
 
-console.log("trimTemp: ", trimTemp([
-    { city: 'Los Angeles', temperature: '  101 °F   ' },
-    { city: 'San Francisco', temperature: ' 84 ° F   ' },
-])); /* -> [
-  { city: 'Los Angeles', temperature: '101°F' },
-  { city: 'San Francisco', temperature: '84°F' },
-] */
+// console.log("trimTemp: ", trimTemp([
+//     { city: 'Los Angeles', temperature: '  101 °F   ' },
+//     { city: 'San Francisco', temperature: ' 84 ° F   ' },
+// ])); /* -> [
+//   { city: 'Los Angeles', temperature: '101°F' },
+//   { city: 'San Francisco', temperature: '84°F' },
+// ] */
 
 function tempForecasts(objects) {
     return objects.map(object => {
@@ -83,11 +83,11 @@ function tempForecasts(objects) {
     })
 }
 
-console.log("tempForecasts: ", tempForecasts([
-    {
-        city: 'Pasadena',
-        temperature: ' 101 °F',
-        state: 'california',
-        region: 'West',
-    }]));// -> ['38°Celsius in Pasadena, California']
+// console.log("tempForecasts: ", tempForecasts([
+//     {
+    //     city: 'Pasadena',
+    //     temperature: ' 101 °F',
+    //     state: 'california',
+    //     region: 'West',
+    // }]));// -> ['38°Celsius in Pasadena, California']
 
