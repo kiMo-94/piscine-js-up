@@ -1,13 +1,9 @@
 
 function citiesOnly(mapArr) {
     if (typeof mapArr[0] === 'string'){
-        // console.log("string in cities");
         return mapArr.map((item) => item.city);
     } else if (typeof mapArr[0] === "object") {
-        // console.log("1")
         return mapArr.map((obj) => {
-            // console.log("obj in cities: ", obj);
-            // console.log(typeof obj);
             return obj.city;
         });
     }
@@ -15,26 +11,13 @@ function citiesOnly(mapArr) {
 
 function statesOnly(mapArr) {
     if (typeof mapArr[0] === "object") {
-        // console.log("2")
         return mapArr.map((obj) => {
-            // console.log("obj in states: ", obj);
             return obj.state;
         });
     } else if (typeof mapArr[0] === 'string'){
-        // console.log("string in states");
         return mapArr.map((item) => item.state);
     }
 }
-
-// console.log("citiesOnly: ", citiesOnly([
-//     {
-//         city: 'Los Angeles',
-//         temperature: '  101 °F   ',
-//     },
-//     {
-//         city: 'San Francisco',
-//         temperature: ' 84 ° F   ',
-//     },]));
 
 function upperCasingStates(strArr) {
     return strArr.map(item => {
@@ -45,13 +28,10 @@ function upperCasingStates(strArr) {
             let remainder = part.slice(1);
             return firstLetterCap + remainder;
         });
-        // Join the transformed parts back into a single string
         return result.join(" ");
     });
 
 }
-
-// console.log("upperCasingStates: ", upperCasingStates(['alabama', 'new jersey']));
 
 function fahrenheitToCelsius(fahrenheitArr) {
     if (typeof fahrenheitArr[0] === "object") {
@@ -65,7 +45,6 @@ function fahrenheitToCelsius(fahrenheitArr) {
             return fToC(parts);
         })
     }
-
 }
 
 function fToC(parts){
@@ -74,8 +53,6 @@ function fToC(parts){
     return Math.floor(tempC) + "°C";
 }
 
-// console.log("fahrenheitToCelsius: ", fahrenheitToCelsius(['68°F', '59°F', '25°F'])); // -> ['20°C', '15°C', '-4°C'])
-
 function trimTemp(objects) {
     return objects.map(object => {
         // return object.temperature.trim().split(" ").join().replaceAll(",", "");
@@ -83,14 +60,6 @@ function trimTemp(objects) {
         return object;
     })
 }
-
-console.log("trimTemp: ", trimTemp([
-    { city: 'Los Angeles', temperature: '  101 °F   ' },
-    { city: 'San Francisco', temperature: ' 84 ° F   ' },
-])); /* -> [
-  { city: 'Los Angeles', temperature: '101°F' },
-  { city: 'San Francisco', temperature: '84°F' },
-] */
 
 function tempForecasts(objects) {
     return objects.map(object => {
@@ -105,18 +74,3 @@ function tempForecasts(objects) {
         return `${tempCelsius}elsius in ${cityName}, ${stateName}`;
     })
 }
-
-console.log("tempForecasts: ", tempForecasts([
-    {
-        city: 'pasadena',
-        temperature: ' 101 °F',
-        state: 'california',
-        region: 'West',
-    }], [
-    {
-        city: 'san francisco',
-        temperature: ' 101 °F',
-        state: 'california',
-        region: 'West',
-    }]));// -> ['38°Celsius in Pasadena, California']
-
