@@ -1,10 +1,29 @@
 
 function citiesOnly(mapArr) {
-    return mapArr.map((item) => item.city);
+    if (typeof mapArr[0] === 'string'){
+        // console.log("string in cities");
+        return mapArr.map((item) => item.city);
+    } else if (typeof mapArr[0] === "object") {
+        // console.log("1")
+        return mapArr.map((obj) => {
+            // console.log("obj in cities: ", obj);
+            // console.log(typeof obj);
+            return obj.city;
+        });
+    }
 }
 
 function statesOnly(mapArr) {
-    return mapArr.map((item) => item.state);
+    if (typeof mapArr[0] === "object") {
+        // console.log("2")
+        return mapArr.map((obj) => {
+            // console.log("obj in states: ", obj);
+            return obj.state;
+        });
+    } else if (typeof mapArr[0] === 'string'){
+        // console.log("string in states");
+        return mapArr.map((item) => item.state);
+    }
 }
 
 // console.log("citiesOnly: ", citiesOnly([
@@ -60,34 +79,44 @@ function fToC(parts){
 function trimTemp(objects) {
     return objects.map(object => {
         // return object.temperature.trim().split(" ").join().replaceAll(",", "");
-        object.temperature =  object.temperature.trim().split(" ").join().replaceAll(",", "");
+        object.temperature =  object.temperature.trim().split(" ").join("");
         return object;
     })
 }
 
-// console.log("trimTemp: ", trimTemp([
-//     { city: 'Los Angeles', temperature: '  101 °F   ' },
-//     { city: 'San Francisco', temperature: ' 84 ° F   ' },
-// ])); /* -> [
-//   { city: 'Los Angeles', temperature: '101°F' },
-//   { city: 'San Francisco', temperature: '84°F' },
-// ] */
+console.log("trimTemp: ", trimTemp([
+    { city: 'Los Angeles', temperature: '  101 °F   ' },
+    { city: 'San Francisco', temperature: ' 84 ° F   ' },
+])); /* -> [
+  { city: 'Los Angeles', temperature: '101°F' },
+  { city: 'San Francisco', temperature: '84°F' },
+] */
 
 function tempForecasts(objects) {
     return objects.map(object => {
-        return fahrenheitToCelsius(objects) + //38°Celsius
-            "elcius in " +
-            upperCasingStates(citiesOnly(objects)) + //Pasadena
-            ", " +
-            upperCasingStates(statesOnly(objects)) //California
+        // Convert Fahrenheit to Celsius for the individual object
+        const tempCelsius = fahrenheitToCelsius([object.temperature])[0]; // [0] because fahrenheitToCelsius returns an array
+
+        // Capitalise city and state
+        const cityName = upperCasingStates([object.city])[0]; // [0] to get the single capitalised string
+        const stateName = upperCasingStates([object.state])[0]; // [0] for the single state string
+
+        // Return the formatted string for each object
+        return `${tempCelsius}elsius in ${cityName}, ${stateName}`;
     })
 }
 
-// console.log("tempForecasts: ", tempForecasts([
-//     {
-    //     city: 'Pasadena',
-    //     temperature: ' 101 °F',
-    //     state: 'california',
-    //     region: 'West',
-    // }]));// -> ['38°Celsius in Pasadena, California']
+console.log("tempForecasts: ", tempForecasts([
+    {
+        city: 'pasadena',
+        temperature: ' 101 °F',
+        state: 'california',
+        region: 'West',
+    }], [
+    {
+        city: 'san francisco',
+        temperature: ' 101 °F',
+        state: 'california',
+        region: 'West',
+    }]));// -> ['38°Celsius in Pasadena, California']
 
