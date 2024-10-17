@@ -1,12 +1,11 @@
 
-function adder(...num){
-    return num.reduce((accumulator,currentNum) => accumulator + currentNum, 0)
+function adder(arr, value){
+    return arr.reduce((accumulator,currentNum) => accumulator + currentNum,
+        value === undefined ? 0 : value);
 }
 
-console.log(adder(1,2,3,4,5));
-
-function sumOrMul(...num) {
-    return num.reduce((accumulator,currentNum) => {
+function sumOrMul(arr, value) {
+    return arr.reduce((accumulator,currentNum) => {
         if (currentNum % 2 === 0) {
             // console.log("current: ", currentNum, "result (*): ", accumulator * currentNum);
             return accumulator * currentNum;
@@ -15,10 +14,12 @@ function sumOrMul(...num) {
             // console.log("current: ", currentNum, "result (+): ", accumulator + currentNum);
             return accumulator + currentNum;
         }
-    }, 0)
+    }, value === undefined ? 0 : value)
 }
 
-function funcExec(...funcArr) {
+console.log(sumOrMul([1, 2, 3, 5, 8], 5))
+
+function funcExec(funcArr, value) {
     return funcArr.reduce(
         (accumulator, item) => {
             if (typeof item === "function") {
@@ -26,7 +27,5 @@ function funcExec(...funcArr) {
             } else {
                 return accumulator;
             }
-        },)
+        }, value === undefined ? 0 : value)
 }
-
-console.log(sumOrMul(1,2,3,4));
