@@ -4,5 +4,3 @@ function forEach(array, func) {
         func(array[i], i, array);
     }
 }
-
-// console.log(forEach([1, 2, 3], console.log()));
