@@ -15,7 +15,7 @@ function filter5Vowels(strArr) {
 
 function filter1DistinctVowel(strArr) {
     return strArr.filter(
-        (item) => new Set(item.toLowerCase().match(/[aeiou]/gi)).size === 1
+        (state) => new Set(state.toLowerCase().match(/[aeiou]/gi)).size === 1
     );}
 // console.log(filter1DistinctVowel(["Arizona","Florida", "Alabama", "Idaho", "Texas", "Indiana", "California", "Ohio", "Hawaii", "Oregon", "Utah"]));
 
