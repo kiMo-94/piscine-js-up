@@ -6,12 +6,12 @@ function longWords (arr) {
 // console.log(longWords(["word1", "wrd2", "word3"]));
 // console.log(longWords(["word1", "word2", "word3"]));
 
-function oneLongWords(arr) {
+function oneLongWord(arr) {
     return arr.some(word => typeof word === "string" && word.length >= 10 );
 }
 
-// console.log(oneLongWords(["word1", "word2", "word3"]));
-// console.log(oneLongWords(["wordWordWord1", "word2", "word3"]));
+// console.log(oneLongWord(["word1", "word2", "word3"]));
+// console.log(oneLongWord(["wordWordWord1", "word2", "word3"]));
 
 function noLongWords(arr) {
     return arr.every(word => typeof word === "string" && word.length < 7);
