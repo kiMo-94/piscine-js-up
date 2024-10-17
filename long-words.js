@@ -1,5 +1,5 @@
 
-function longWords (arr) {
+function longWords(arr) {
     return arr.every(word => typeof word === "string" && word.length >= 5);
 }
 
