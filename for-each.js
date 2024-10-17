@@ -5,4 +5,4 @@ function forEach(array, func) {
     }
 }
 
-console.log(forEach([1, 2, 3], console.log()));
+// console.log(forEach([1, 2, 3], console.log()));
