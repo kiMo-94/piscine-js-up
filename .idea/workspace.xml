@@ -5,11 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="db99a8c9-47e6-469c-b9b7-c33688ed9038" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/get-them-all.data.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/get-them-all.data.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/get-them-all.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,7 +31,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;//wsl.localhost/Ubuntu/home/kornal/crossword&quot;,
+    &quot;last_opened_file_path&quot;: &quot;//wsl.localhost/Ubuntu/home/kornal/groupie-tracker&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -91,6 +87,9 @@
       <workItem from="1729036275125" duration="335000" />
       <workItem from="1729086816840" duration="16090000" />
       <workItem from="1729188675417" duration="4132000" />
+      <workItem from="1729359504992" duration="208000" />
+      <workItem from="1729426884653" duration="2059000" />
+      <workItem from="1729519146416" duration="1270000" />
     </task>
     <servers />
   </component>
