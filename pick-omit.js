@@ -6,7 +6,7 @@
 function pick(obj, arr) {
     let newObject = {};
     for (const [key, value] of Object.entries(obj)) {
-        if (arr.includes(key)) newObject[value] = key;
+        if (arr.includes(key)) newObject[key] = value;
     }
     return newObject;
 }
@@ -14,7 +14,7 @@ function pick(obj, arr) {
 function omit(obj, arr) {
     let newObject = {};
     for (const [key, value] of Object.entries(obj)) {
-        if (!arr.includes(key)) newObject[value] = key;
+        if (!arr.includes(key)) newObject[key] = value;
     }
     return newObject;
 }
