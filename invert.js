@@ -2,8 +2,11 @@
 
 function invert(obj) {
     let newObject = {};
-    for (let key in obj) {
-        newObject[obj[key]] = key;
+    for (const [key, value] of Object.entries(obj)) {
+        newObject[value] = key;
     }
     return newObject;
 }
+
+console.log(invert({ f: 5}));
+console.log(invert({ f: 5, __proto__: { d: 6 } }));
