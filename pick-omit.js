@@ -18,3 +18,12 @@ function omit(obj, arr) {
     }
     return newObject;
 }
+
+let agent = {
+    firstName: 'James',
+        lastName: 'Bond',
+        age: 25,
+        email: 'jamesbond@hotmail.com',
+};
+
+// console.log(omit(agent, ['firstName', 'lastName']));
