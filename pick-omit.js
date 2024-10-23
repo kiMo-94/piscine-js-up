@@ -6,15 +6,24 @@
 function pick(obj, arr) {
     let newObject = {};
     for (const [key, value] of Object.entries(obj)) {
-        if (arr.includes(key)) newObject[key] = value;
+        const regex = new RegExp (`^${key}$`);
+        if ((typeof arr === "string" && arr.match(regex)) ||
+            (Array.isArray(arr) && arr.includes(key))) {
+            newObject[key] = value;
+        }
     }
     return newObject;
 }
 
 function omit(obj, arr) {
     let newObject = {};
+
     for (const [key, value] of Object.entries(obj)) {
-        if (!arr.includes(key)) newObject[key] = value;
+        const regex = new RegExp (`^${key}$`);
+        if (!((typeof arr === "string" && arr.match(regex)) ||
+            (Array.isArray(arr) && arr.includes(key)))) {
+            newObject[key] = value;
+        }
     }
     return newObject;
 }
@@ -26,4 +35,5 @@ let agent = {
         email: 'jamesbond@hotmail.com',
 };
 
-// console.log(omit(agent, ['firstName', 'lastName']));
+console.log(pick(agent, ['firstName', 'lastName']));
+console.log(omit(agent, ['firstName', 'lastName']));
